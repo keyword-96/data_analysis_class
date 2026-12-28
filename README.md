@@ -50,3 +50,12 @@ IaaS(Infrastructure as a service): 인프라 수준의 서비스로 서버와 �
 PaaS(Platform as a service): 개발자에게 플랫폼 환경을 제공해 애플리케이션 개발과 배포를 지원합니다.
 
 SaaS( Software as a service): 완전히 운영되는 소프트웨어를 제공하며, 사용자는 애플리케이션을 웹을 통해 사용합니다.
+
+<!-- docs:deployment:2c8eb45e -->
+## Deployment
+
+A deployment should start from a tagged and tested revision.
+
+- Verify the service after restart.
+- Confirm the expected revision is running.
+<!-- /docs:deployment:2c8eb45e -->
